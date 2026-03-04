@@ -1,0 +1,20 @@
+{
+  "name": "archgen",
+  "version": "1.0.0",
+  "description": "CLI tool to generate Flutter Clean Architecture features using Gemini API",
+  "main": "index.js",
+  "bin": {
+    "archgen": "./index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.1.2",
+    "dotenv": "^16.4.5",
+    "inquirer": "^9.2.14"
+  },
+  "author": "",
+  "license": "ISC"
+}
